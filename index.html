@@ -1,0 +1,2093 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PSG GYM | Premium Fitness Centre in Coimbatore</title>
+
+<meta name="description"
+content="PSG GYM - Premium fitness centre in Sitra, Coimbatore. Strength training, personal training, HIIT, weight loss and modern gym facilities.">
+
+<meta name="keywords"
+content="PSG Gym, gym in Sitra, gym in Coimbatore, fitness centre Coimbatore, personal training">
+
+<meta name="theme-color" content="#070707">
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root{
+--bg:#070707;
+--card:#111111;
+--card2:#161616;
+--text:#ffffff;
+--muted:#999999;
+--border:rgba(255,255,255,.10);
+--accent:#d7ff00;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Inter,Arial,sans-serif;
+background:var(--bg);
+color:white;
+line-height:1.6;
+}
+
+a{
+color:inherit;
+text-decoration:none;
+}
+
+button,input,textarea{
+font-family:inherit;
+}
+
+img{
+max-width:100%;
+display:block;
+}
+
+.navbar{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+z-index:1000;
+
+display:flex;
+align-items:center;
+justify-content:space-between;
+
+padding:18px 6%;
+
+background:rgba(7,7,7,.88);
+backdrop-filter:blur(15px);
+
+border-bottom:1px solid var(--border);
+}
+
+.logo{
+font-size:1.35rem;
+font-weight:900;
+letter-spacing:-1px;
+}
+
+.logo span{
+color:var(--accent);
+}
+
+.nav-links{
+display:flex;
+align-items:center;
+gap:22px;
+}
+
+.nav-links a{
+font-size:.72rem;
+font-weight:800;
+text-transform:uppercase;
+color:#ddd;
+transition:.2s;
+}
+
+.nav-links a:hover{
+color:var(--accent);
+}
+
+.nav-cta{
+padding:10px 16px;
+background:var(--accent);
+color:#000!important;
+}
+
+.menu{
+display:none;
+background:none;
+border:0;
+color:white;
+font-size:28px;
+cursor:pointer;
+}
+
+.hero{
+min-height:100vh;
+
+position:relative;
+
+display:flex;
+align-items:center;
+
+background-image:url(
+'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2200&q=90'
+);
+
+background-size:cover;
+background-position:center;
+}
+
+.hero-overlay{
+position:absolute;
+inset:0;
+
+background:
+linear-gradient(
+90deg,
+rgba(0,0,0,.95),
+rgba(0,0,0,.55),
+rgba(0,0,0,.75)
+);
+}
+
+.hero-content{
+position:relative;
+z-index:1;
+
+max-width:850px;
+
+padding:150px 7% 80px;
+}
+
+.eyebrow{
+color:var(--accent);
+
+font-size:.72rem;
+font-weight:900;
+
+letter-spacing:2.5px;
+
+margin-bottom:16px;
+}
+
+.hero h1{
+font-size:clamp(3.3rem,8vw,7.5rem);
+
+line-height:.9;
+
+letter-spacing:-5px;
+
+font-weight:900;
+}
+
+.hero h1 span{
+color:var(--accent);
+}
+
+.hero-text{
+max-width:600px;
+
+margin:28px 0;
+
+font-size:1.05rem;
+
+color:#ddd;
+}
+
+.buttons{
+display:flex;
+gap:12px;
+flex-wrap:wrap;
+}
+
+.btn{
+display:inline-flex;
+
+align-items:center;
+justify-content:center;
+
+min-height:48px;
+
+padding:13px 23px;
+
+font-size:.76rem;
+
+font-weight:900;
+
+letter-spacing:.8px;
+
+border:1px solid transparent;
+
+cursor:pointer;
+
+transition:.25s;
+}
+
+.btn-primary{
+background:var(--accent);
+color:#000;
+}
+
+.btn-primary:hover{
+transform:translateY(-2px);
+}
+
+.btn-secondary{
+border-color:white;
+color:white;
+}
+
+.btn-secondary:hover{
+background:white;
+color:black;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+
+border-bottom:1px solid var(--border);
+}
+
+.stat{
+padding:35px 20px;
+
+text-align:center;
+
+border-right:1px solid var(--border);
+}
+
+.stat:last-child{
+border-right:none;
+}
+
+.stat strong{
+display:block;
+
+color:var(--accent);
+
+font-size:2rem;
+
+font-weight:900;
+}
+
+.stat span{
+color:#999;
+
+font-size:.75rem;
+
+text-transform:uppercase;
+
+letter-spacing:1px;
+}
+
+section{
+padding:110px 7%;
+}
+
+.dark{
+background:#0d0d0d;
+}
+
+.about{
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:80px;
+
+align-items:center;
+}
+
+.about img{
+width:100%;
+
+aspect-ratio:4/5;
+
+object-fit:cover;
+}
+
+.about h2,
+.heading h2,
+.cta h2{
+font-size:clamp(2.3rem,5vw,4.7rem);
+
+line-height:.98;
+
+letter-spacing:-2px;
+
+font-weight:900;
+}
+
+.about-text{
+color:#999;
+
+margin:25px 0;
+
+max-width:600px;
+}
+
+.features{
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:14px;
+
+color:#ddd;
+
+font-size:.88rem;
+}
+
+.heading{
+max-width:750px;
+
+margin-bottom:45px;
+}
+
+.heading p:last-child{
+color:#999;
+
+margin-top:12px;
+}
+
+.programs{
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:15px;
+}
+
+.card{
+padding:30px;
+
+background:var(--card);
+
+border:1px solid var(--border);
+
+transition:.25s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+
+border-color:rgba(215,255,0,.5);
+}
+
+.icon{
+font-size:1.8rem;
+
+margin-bottom:25px;
+}
+
+.card h3{
+font-size:1.05rem;
+
+margin-bottom:10px;
+}
+
+.card p{
+color:#999;
+
+font-size:.84rem;
+}
+
+.card a{
+display:inline-block;
+
+margin-top:20px;
+
+color:var(--accent);
+
+font-size:.75rem;
+
+font-weight:800;
+}
+
+.trainers{
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:20px;
+}
+
+.trainer{
+background:var(--card);
+
+border:1px solid var(--border);
+}
+
+.trainer img{
+width:100%;
+
+aspect-ratio:4/5;
+
+object-fit:cover;
+}
+
+.trainer-info{
+padding:20px;
+}
+
+.trainer-info h3{
+font-size:1.2rem;
+}
+
+.trainer-info p{
+color:#999;
+
+font-size:.85rem;
+}
+
+.trainer-info span{
+color:var(--accent);
+
+font-size:.72rem;
+
+font-weight:800;
+}
+
+.memberships{
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:20px;
+}
+
+.plan{
+position:relative;
+
+padding:38px 30px;
+
+background:var(--card2);
+
+border:1px solid var(--border);
+}
+
+.plan.popular{
+border-color:var(--accent);
+
+transform:translateY(-8px);
+}
+
+.popular-label{
+position:absolute;
+
+top:0;
+right:0;
+
+padding:7px 12px;
+
+background:var(--accent);
+
+color:#000;
+
+font-size:.65rem;
+
+font-weight:900;
+}
+
+.plan h3{
+letter-spacing:2px;
+}
+
+.price{
+font-size:3rem;
+
+font-weight:900;
+
+margin:20px 0;
+}
+
+.price small{
+color:#888;
+
+font-size:.8rem;
+
+font-weight:500;
+}
+
+.plan ul{
+list-style:none;
+
+min-height:160px;
+
+color:#bbb;
+
+font-size:.88rem;
+}
+
+.plan li{
+margin:10px 0;
+}
+
+.full{
+width:100%;
+}
+
+.gallery{
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:12px;
+}
+
+.gallery button{
+padding:0;
+
+border:0;
+
+background:none;
+
+overflow:hidden;
+
+cursor:pointer;
+}
+
+.gallery img{
+width:100%;
+
+aspect-ratio:4/3;
+
+object-fit:cover;
+
+transition:.35s;
+}
+
+.gallery button:hover img{
+transform:scale(1.06);
+}
+
+.testimonials{
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:15px;
+}
+
+.testimonial{
+padding:28px;
+
+background:var(--card);
+
+border:1px solid var(--border);
+}
+
+.stars{
+color:var(--accent);
+
+letter-spacing:2px;
+
+margin-bottom:20px;
+}
+
+.testimonial p{
+min-height:120px;
+
+color:#bbb;
+
+font-size:.9rem;
+}
+
+.testimonial strong{
+font-size:.85rem;
+}
+
+.cta{
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+gap:30px;
+
+padding:90px 7%;
+
+background:var(--accent);
+
+color:#000;
+}
+
+.cta .eyebrow{
+color:#000;
+}
+
+.black{
+background:#000;
+
+color:white;
+}
+
+.whatsapp{
+border:1px solid #000;
+
+color:#000;
+}
+
+.whatsapp:hover{
+background:#000;
+
+color:white;
+}
+
+.contact{
+background:#080808;
+}
+
+.contact-grid{
+display:grid;
+
+grid-template-columns:.8fr 1.2fr;
+
+gap:70px;
+}
+
+.contact-item{
+display:flex;
+
+gap:15px;
+
+margin-bottom:25px;
+}
+
+.contact-item span{
+font-size:1.2rem;
+}
+
+.contact-item p{
+color:#999;
+
+font-size:.9rem;
+}
+
+.contact-item strong{
+color:white;
+}
+
+.contact-item a{
+color:var(--accent);
+}
+
+.form{
+display:grid;
+
+gap:16px;
+}
+
+.form label{
+display:grid;
+
+gap:7px;
+
+font-size:.75rem;
+
+text-transform:uppercase;
+
+letter-spacing:1px;
+
+font-weight:800;
+}
+
+.form input,
+.form textarea{
+width:100%;
+
+padding:13px 14px;
+
+border:1px solid var(--border);
+
+background:#111;
+
+color:white;
+
+outline:none;
+}
+
+.form input:focus,
+.form textarea:focus{
+border-color:var(--accent);
+}
+
+.form textarea{
+resize:vertical;
+}
+
+.form-message{
+color:var(--accent);
+
+font-size:.85rem;
+}
+
+.footer{
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:30px;
+
+padding:50px 7% 25px;
+
+background:#050505;
+
+border-top:1px solid var(--border);
+}
+
+.footer p{
+color:#777;
+
+font-size:.8rem;
+
+margin-top:10px;
+}
+
+.footer-links{
+display:flex;
+
+justify-content:flex-end;
+
+gap:20px;
+
+flex-wrap:wrap;
+}
+
+.footer-links a{
+color:#999;
+
+font-size:.8rem;
+}
+
+.copyright{
+grid-column:1/-1;
+
+padding-top:20px;
+
+border-top:1px solid var(--border);
+
+color:#555;
+
+font-size:.72rem;
+}
+
+.lightbox{
+position:fixed;
+
+inset:0;
+
+z-index:2000;
+
+display:none;
+
+place-items:center;
+
+padding:30px;
+
+background:rgba(0,0,0,.95);
+}
+
+.lightbox.active{
+display:grid;
+}
+
+.lightbox img{
+max-width:92vw;
+
+max-height:85vh;
+
+object-fit:contain;
+}
+
+.close{
+position:absolute;
+
+top:15px;
+right:25px;
+
+border:0;
+
+background:none;
+
+color:white;
+
+font-size:3rem;
+
+cursor:pointer;
+}
+
+@media(max-width:1100px){
+
+.nav-links{
+gap:13px;
+}
+
+.nav-links a{
+font-size:.65rem;
+}
+
+.programs{
+grid-template-columns:repeat(2,1fr);
+}
+
+.testimonials{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:760px){
+
+.navbar{
+padding:15px 5%;
+}
+
+.menu{
+display:block;
+}
+
+.nav-links{
+position:absolute;
+
+top:70px;
+
+left:0;
+right:0;
+
+display:none;
+
+flex-direction:column;
+
+align-items:stretch;
+
+padding:20px;
+
+background:#080808;
+
+border-bottom:1px solid var(--border);
+}
+
+.nav-links.active{
+display:flex;
+}
+
+.nav-links a{
+padding:10px;
+
+font-size:.75rem;
+}
+
+.nav-cta{
+text-align:center;
+}
+
+.hero-content{
+padding:140px 6% 80px;
+}
+
+.hero h1{
+font-size:clamp(3rem,15vw,5rem);
+
+letter-spacing:-3px;
+}
+
+.stats{
+grid-template-columns:1fr 1fr;
+}
+
+.stat{
+border-bottom:1px solid var(--border);
+}
+
+.stat:nth-child(2){
+border-right:none;
+}
+
+section{
+padding:75px 6%;
+}
+
+.about{
+grid-template-columns:1fr;
+
+gap:40px;
+}
+
+.features{
+grid-template-columns:1fr;
+}
+
+.programs,
+.trainers,
+.memberships,
+.gallery,
+.testimonials{
+grid-template-columns:1fr;
+}
+
+.plan.popular{
+transform:none;
+}
+
+.cta{
+flex-direction:column;
+
+align-items:flex-start;
+
+padding:70px 6%;
+}
+
+.contact-grid{
+grid-template-columns:1fr;
+
+gap:45px;
+}
+
+.footer{
+grid-template-columns:1fr;
+}
+
+.footer-links{
+justify-content:flex-start;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header class="navbar">
+
+<a href="#home" class="logo">
+<span>PSG</span> GYM
+</a>
+
+<button
+class="menu"
+id="menuButton"
+aria-label="Open menu">
+☰
+</button>
+
+<nav class="nav-links" id="navLinks">
+
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#programs">Programs</a>
+<a href="#trainers">Trainers</a>
+<a href="#membership">Membership</a>
+<a href="#gallery">Gallery</a>
+<a href="#testimonials">Testimonials</a>
+<a href="#contact">Contact</a>
+
+<a href="#membership" class="nav-cta">
+JOIN NOW
+</a>
+
+</nav>
+
+</header>
+
+
+<!-- HERO -->
+
+<section id="home" class="hero">
+
+<div class="hero-overlay"></div>
+
+<div class="hero-content">
+
+<p class="eyebrow">
+COIMBATORE • SITRA
+</p>
+
+<h1>
+BUILD YOUR
+<br>
+<span>STRONGEST SELF.</span>
+</h1>
+
+<p class="hero-text">
+Train harder. Move better. Become stronger.
+Join a community dedicated to fitness,
+discipline and results.
+</p>
+
+<div class="buttons">
+
+<a
+href="#membership"
+class="btn btn-primary">
+JOIN NOW
+</a>
+
+<a
+href="#programs"
+class="btn btn-secondary">
+VIEW PROGRAMS
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- STATS -->
+
+<div class="stats">
+
+<div class="stat">
+<strong>500+</strong>
+<span>Members</span>
+</div>
+
+<div class="stat">
+<strong>10+</strong>
+<span>Expert Trainers</span>
+</div>
+
+<div class="stat">
+<strong>5+</strong>
+<span>Years Experience</span>
+</div>
+
+<div class="stat">
+<strong>20+</strong>
+<span>Weekly Classes</span>
+</div>
+
+</div>
+
+
+<!-- ABOUT -->
+
+<section id="about" class="about">
+
+<div>
+
+<img
+src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=85"
+alt="PSG GYM interior"
+loading="lazy">
+
+</div>
+
+<div>
+
+<p class="eyebrow">
+ABOUT PSG GYM
+</p>
+
+<h2>
+TRAIN WITH PURPOSE.
+<br>
+LIVE WITH STRENGTH.
+</h2>
+
+<p class="about-text">
+PSG GYM in Sitra, Coimbatore provides
+a focused and motivating environment
+for people who want to improve their
+strength, fitness and overall performance.
+</p>
+
+<div class="features">
+
+<span>✓ Modern equipment</span>
+<span>✓ Certified trainers</span>
+<span>✓ Personalized training</span>
+<span>✓ Clean environment</span>
+<span>✓ Beginner friendly</span>
+<span>✓ Strength & conditioning</span>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PROGRAMS -->
+
+<section id="programs" class="dark">
+
+<div class="heading">
+
+<p class="eyebrow">
+TRAINING PROGRAMS
+</p>
+
+<h2>
+TRAIN FOR YOUR GOAL.
+</h2>
+
+<p>
+Choose a training style that fits
+your goals and lifestyle.
+</p>
+
+</div>
+
+
+<div class="programs">
+
+<div class="card">
+<div class="icon">🏋️</div>
+<h3>Strength Training</h3>
+<p>
+Build strength through structured
+resistance training and progressive workouts.
+</p>
+<a href="#contact">Learn More →</a>
+</div>
+
+<div class="card">
+<div class="icon">🔥</div>
+<h3>Weight Loss</h3>
+<p>
+Improve conditioning with practical
+workouts designed around consistency.
+</p>
+<a href="#contact">Learn More →</a>
+</div>
+
+<div class="card">
+<div class="icon">💪</div>
+<h3>Muscle Building</h3>
+<p>
+Train smarter with progressive workouts
+designed around your goals.
+</p>
+<a href="#contact">Learn More →</a>
+</div>
+
+<div class="card">
+<div class="icon">🎯</div>
+<h3>Personal Training</h3>
+<p>
+Focused coaching and training plans
+tailored to your fitness level.
+</p>
+<a href="#contact">Learn More →</a>
+</div>
+
+<div class="card">
+<div class="icon">⚡</div>
+<h3>Functional Training</h3>
+<p>
+Improve mobility, stability, strength
+and everyday movement.
+</p>
+<a href="#contact">Learn More →</a>
+</div>
+
+<div class="card">
+<div class="icon">❤️</div>
+<h3>HIIT</h3>
+<p>
+High-energy interval training designed
+to improve conditioning.
+</p>
+<a href="#contact">Learn More →</a>
+</div>
+
+<div class="card">
+<div class="icon">🚴</div>
+<h3>Cardio</h3>
+<p>
+Build endurance with dedicated
+cardio-focused training.
+</p>
+<a href="#contact">Learn More →</a>
+</div>
+
+<div class="card">
+<div class="icon">👥</div>
+<h3>Group Classes</h3>
+<p>
+Train together with energetic sessions
+and a supportive community.
+</p>
+<a href="#contact">Learn More →</a>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- TRAINERS -->
+
+<section id="trainers">
+
+<div class="heading">
+
+<p class="eyebrow">
+OUR COACHES
+</p>
+
+<h2>
+MEET YOUR TRAINERS.
+</h2>
+
+</div>
+
+
+<div class="trainers">
+
+<div class="trainer">
+
+<img
+src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=900&q=85"
+alt="Trainer"
+loading="lazy">
+
+<div class="trainer-info">
+
+<h3>
+Arun Kumar
+</h3>
+
+<p>
+Certified Strength Coach
+</p>
+
+<span>
+8 Years Experience
+</span>
+
+</div>
+
+</div>
+
+
+<div class="trainer">
+
+<img
+src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=900&q=85"
+alt="Fitness trainer"
+loading="lazy">
+
+<div class="trainer-info">
+
+<h3>
+Priya Raj
+</h3>
+
+<p>
+Fitness & Conditioning Coach
+</p>
+
+<span>
+6 Years Experience
+</span>
+
+</div>
+
+</div>
+
+
+<div class="trainer">
+
+<img
+src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=85"
+alt="Personal trainer"
+loading="lazy">
+
+<div class="trainer-info">
+
+<h3>
+Karthik S
+</h3>
+
+<p>
+Personal Trainer
+</p>
+
+<span>
+7 Years Experience
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- MEMBERSHIP -->
+
+<section id="membership" class="dark">
+
+<div class="heading">
+
+<p class="eyebrow">
+MEMBERSHIP
+</p>
+
+<h2>
+CHOOSE YOUR LEVEL.
+</h2>
+
+</div>
+
+
+<div class="memberships">
+
+
+<div class="plan">
+
+<h3>
+BASIC
+</h3>
+
+<div class="price">
+₹999
+<small>/month</small>
+</div>
+
+<ul>
+<li>✓ Gym Access</li>
+<li>✓ Basic Training Guidance</li>
+<li>✓ Locker Access</li>
+</ul>
+
+<a
+href="#contact"
+class="btn btn-primary full">
+JOIN NOW
+</a>
+
+</div>
+
+
+<div class="plan popular">
+
+<span class="popular-label">
+MOST POPULAR
+</span>
+
+<h3>
+PRO
+</h3>
+
+<div class="price">
+₹1,499
+<small>/month</small>
+</div>
+
+<ul>
+<li>✓ Gym Access</li>
+<li>✓ Training Sessions</li>
+<li>✓ Group Classes</li>
+<li>✓ Progress Tracking</li>
+</ul>
+
+<a
+href="#contact"
+class="btn btn-primary full">
+JOIN NOW
+</a>
+
+</div>
+
+
+<div class="plan">
+
+<h3>
+ELITE
+</h3>
+
+<div class="price">
+₹2,499
+<small>/month</small>
+</div>
+
+<ul>
+<li>✓ Gym Access</li>
+<li>✓ Personal Training</li>
+<li>✓ Group Classes</li>
+<li>✓ Nutrition Guidance</li>
+<li>✓ Progress Tracking</li>
+</ul>
+
+<a
+href="#contact"
+class="btn btn-primary full">
+JOIN NOW
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- GALLERY -->
+
+<section id="gallery">
+
+<div class="heading">
+
+<p class="eyebrow">
+GALLERY
+</p>
+
+<h2>
+THE TRAINING FLOOR.
+</h2>
+
+</div>
+
+
+<div class="gallery">
+
+<button onclick="openLightbox(this.querySelector('img').src)">
+<img
+src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=85"
+alt="Gym interior"
+loading="lazy">
+</button>
+
+<button onclick="openLightbox(this.querySelector('img').src)">
+<img
+src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=1200&q=85"
+alt="Gym equipment"
+loading="lazy">
+</button>
+
+<button onclick="openLightbox(this.querySelector('img').src)">
+<img
+src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&q=85"
+alt="Workout"
+loading="lazy">
+</button>
+
+<button onclick="openLightbox(this.querySelector('img').src)">
+<img
+src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=1200&q=85"
+alt="Training"
+loading="lazy">
+</button>
+
+<button onclick="openLightbox(this.querySelector('img').src)">
+<img
+src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=85"
+alt="Fitness"
+loading="lazy">
+</button>
+
+<button onclick="openLightbox(this.querySelector('img').src)">
+<img
+src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=1200&q=85"
+alt="Gym workout"
+loading="lazy">
+</button>
+
+</div>
+
+</section>
+
+
+<!-- TESTIMONIALS -->
+
+<section id="testimonials" class="dark">
+
+<div class="heading">
+
+<p class="eyebrow">
+MEMBER STORIES
+</p>
+
+<h2>
+WHAT MEMBERS SAY.
+</h2>
+
+</div>
+
+
+<div class="testimonials">
+
+<div class="testimonial">
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+"Great equipment, friendly trainers
+and a motivating atmosphere."
+</p>
+
+<strong>
+Rahul
+</strong>
+
+</div>
+
+
+<div class="testimonial">
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+"The trainers helped me stay consistent
+and understand how to train properly."
+</p>
+
+<strong>
+Sanjay
+</strong>
+
+</div>
+
+
+<div class="testimonial">
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+"Good place for beginners and experienced
+lifters. Very motivating environment."
+</p>
+
+<strong>
+Vishnu
+</strong>
+
+</div>
+
+
+<div class="testimonial">
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+"I really like the equipment and overall
+atmosphere. The staff are supportive."
+</p>
+
+<strong>
+Akash
+</strong>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CTA -->
+
+<section class="cta">
+
+<div>
+
+<p class="eyebrow">
+YOUR NEXT LEVEL STARTS HERE
+</p>
+
+<h2>
+READY TO LEVEL UP?
+</h2>
+
+<p>
+Your transformation starts
+with one decision.
+</p>
+
+</div>
+
+
+<div class="buttons">
+
+<a
+href="#membership"
+class="btn black">
+JOIN NOW
+</a>
+
+<a
+href="https://wa.me/919790508579?text=Hi%20PSG%20GYM%2C%20I%20want%20to%20know%20more%20about%20membership."
+target="_blank"
+class="btn whatsapp">
+WHATSAPP US
+</a>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+
+<div class="heading">
+
+<p class="eyebrow">
+CONTACT PSG GYM
+</p>
+
+<h2>
+LET'S GET YOU STARTED.
+</h2>
+
+</div>
+
+
+<div class="contact-grid">
+
+
+<div>
+
+
+<div class="contact-item">
+
+<span>📍</span>
+
+<p>
+
+<strong>Location</strong>
+<br>
+
+Sitra, Coimbatore,
+Tamil Nadu
+
+</p>
+
+</div>
+
+
+<div class="contact-item">
+
+<span>📞</span>
+
+<p>
+
+<strong>Phone</strong>
+<br>
+
+<a href="tel:+919790508579">
++91 97905 08579
+</a>
+
+</p>
+
+</div>
+
+
+<div class="contact-item">
+
+<span>✉️</span>
+
+<p>
+
+<strong>Email</strong>
+<br>
+
+<a href="mailto:balajinivethan@gmail.com">
+balajinivethan@gmail.com
+</a>
+
+</p>
+
+</div>
+
+
+<div class="contact-item">
+
+<span>🕐</span>
+
+<p>
+
+<strong>Opening Hours</strong>
+<br>
+
+05:00 AM – 07:00 PM
+
+</p>
+
+</div>
+
+
+<a
+href="https://www.google.com/maps/search/?api=1&query=PSG+GYM+Sitra+Coimbatore"
+target="_blank"
+class="btn btn-primary">
+
+OPEN GOOGLE MAPS
+
+</a>
+
+</div>
+
+
+<!-- CONTACT FORM -->
+
+<form
+class="form"
+id="contactForm">
+
+<label>
+
+Name
+
+<input
+type="text"
+name="name"
+required
+placeholder="Your name">
+
+</label>
+
+
+<label>
+
+Phone
+
+<input
+type="tel"
+name="phone"
+required
+placeholder="+91 98765 43210">
+
+</label>
+
+
+<label>
+
+Email
+
+<input
+type="email"
+name="email"
+required
+placeholder="you@example.com">
+
+</label>
+
+
+<label>
+
+Message
+
+<textarea
+name="message"
+rows="5"
+required
+placeholder="Tell us about your fitness goal..."></textarea>
+
+</label>
+
+
+<button
+type="submit"
+class="btn btn-primary">
+
+SEND ENQUIRY
+
+</button>
+
+
+<p
+id="formMessage"
+class="form-message">
+</p>
+
+</form>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<div>
+
+<a
+href="#home"
+class="logo">
+
+<span>PSG</span> GYM
+
+</a>
+
+<p>
+Premium fitness training
+in Sitra, Coimbatore.
+</p>
+
+</div>
+
+
+<div class="footer-links">
+
+<a href="#about">
+About
+</a>
+
+<a href="#programs">
+Programs
+</a>
+
+<a href="#membership">
+Membership
+</a>
+
+<a href="#contact">
+Contact
+</a>
+
+</div>
+
+
+<div class="copyright">
+
+© <span id="year"></span>
+PSG GYM. All rights reserved.
+
+</div>
+
+</footer>
+
+
+<!-- LIGHTBOX -->
+
+<div
+id="lightbox"
+class="lightbox"
+onclick="closeLightbox()">
+
+<button
+class="close"
+onclick="closeLightbox()">
+
+×
+
+</button>
+
+<img
+id="lightboxImage"
+src=""
+alt="Gym image">
+
+</div>
+
+
+<script>
+
+/* MOBILE MENU */
+
+const menuButton =
+document.getElementById("menuButton");
+
+const navLinks =
+document.getElementById("navLinks");
+
+menuButton.addEventListener(
+"click",
+function(){
+
+navLinks.classList.toggle(
+"active"
+);
+
+}
+);
+
+
+/* CLOSE MENU AFTER CLICK */
+
+document
+.querySelectorAll(".nav-links a")
+.forEach(function(link){
+
+link.addEventListener(
+"click",
+function(){
+
+navLinks.classList.remove(
+"active"
+);
+
+}
+);
+
+});
+
+
+/* LIGHTBOX */
+
+function openLightbox(image){
+
+const lightbox =
+document.getElementById(
+"lightbox"
+);
+
+const imageElement =
+document.getElementById(
+"lightboxImage"
+);
+
+imageElement.src = image;
+
+lightbox.classList.add(
+"active"
+);
+
+}
+
+
+function closeLightbox(){
+
+const lightbox =
+document.getElementById(
+"lightbox"
+);
+
+lightbox.classList.remove(
+"active"
+);
+
+}
+
+
+/* ESC KEY */
+
+document.addEventListener(
+"keydown",
+function(event){
+
+if(event.key === "Escape"){
+
+closeLightbox();
+
+}
+
+}
+);
+
+
+/* YEAR */
+
+document.getElementById(
+"year"
+).textContent =
+new Date().getFullYear();
+
+
+/* CONTACT FORM */
+
+const contactForm =
+document.getElementById(
+"contactForm"
+);
+
+const formMessage =
+document.getElementById(
+"formMessage"
+);
+
+
+contactForm.addEventListener(
+"submit",
+function(event){
+
+event.preventDefault();
+
+
+const name =
+contactForm.name.value.trim();
+
+const phone =
+contactForm.phone.value.trim();
+
+const email =
+contactForm.email.value.trim();
+
+const message =
+contactForm.message.value.trim();
+
+
+if(
+!name ||
+!phone ||
+!email ||
+!message
+){
+
+formMessage.textContent =
+"Please fill in all fields.";
+
+return;
+
+}
+
+
+/*
+Since this is a free static GitHub Pages
+website, there is no backend database.
+
+This opens WhatsApp with the enquiry.
+*/
+
+const text =
+`Hi PSG GYM,
+
+I want to make an enquiry.
+
+Name: ${name}
+Phone: ${phone}
+Email: ${email}
+
+Message:
+${message}`;
+
+
+const whatsappURL =
+"https://wa.me/919790508579?text=" +
+encodeURIComponent(text);
+
+
+window.open(
+whatsappURL,
+"_blank"
+);
+
+
+formMessage.textContent =
+"Your enquiry is ready to send on WhatsApp.";
+
+contactForm.reset();
+
+});
+
+</script>
+
+</body>
+</html>
